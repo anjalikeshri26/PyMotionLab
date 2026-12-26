@@ -1,10 +1,6 @@
 # ✨ PyMotionLab
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:12002F,50:5425A8,100:A855F7&height=200&section=header&text=PyMotionLab&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=Where%20Python%20Meets%20Motion%20%26%20Creativity&descAlignY=60&descSize=17" width="100%"/>
-</p>
-
-<p align="center">
   <b>A creative Python animation laboratory.</b><br/>
   Transforming code into motion, mathematics into art, and imagination into interactive visual experiences.
 </p>
